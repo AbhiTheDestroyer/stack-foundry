@@ -1,0 +1,14 @@
+{
+  "name": "Stack Foundry",
+  "short_name": "Stack Foundry",
+  "description": "One-tap arcade game: drop sliding layers onto your tower, chain perfect drops, chase the high score.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#070b1c",
+  "theme_color": "#070b1c",
+  "categories": ["games", "arcade"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

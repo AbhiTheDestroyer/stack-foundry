@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Stack Foundry</string>
+    <string name="title_activity_main">Stack Foundry</string>
+    <string name="package_name">com.abhishek.stackfoundry</string>
+    <string name="custom_url_scheme">com.abhishek.stackfoundry</string>
+</resources>
